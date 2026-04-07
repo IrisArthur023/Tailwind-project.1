@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Martch Dental Care</title>
+      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+      <script src="https://kit.fontawesome.com/c066c1bf2b.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="navbar">
+        <nav class="absolute top-0 left-0 w-full z-50 bg-blue-900/80 backdrop-blur-md border-b border-blue-800/30 flex justify-between items-center p-4">
+            <div>
+                <h1 class="text-gray-100 font-bold font-serif text-4xl flex items-center gap-2 px-4"> <img src="dent.2.jpg" alt="Logo" class="w-20 h-20 object-contain">Dental Care</h1>
+            </div>    
+            <div class="space-x-5">
+                <a href="index.html" class=" text-gray-100 hover:text-orange-300"> Home</a>
+                <a href="about.html" class="text-gray-100 hover:text-orange-300"> About</a> 
+                <a href="properties.html" class="text-gray-100 hover:text-orange-300"> Properties</a>
+                <a href="blog.html" class="text-gray-100 hover:text-orange-300"> Blog</a>
+                <button class="bg-blue-300 text-white font-bold text-xl px-6 h-12 rounded shadow-lg hover:text-green-600 hover:bg-gray-200">
+                    <a href="form.html">Book appointment</a>
+                </button>
+
+            </div>
+        </nav>
+    </div>
+    
+    <main class="flex-grow space-y-24">
+        <!-- Slider Section -->
+        <section class="relative h-[600px] w-full overflow-hidden bg-slate-900">
+            <!-- Background Image with Overlay -->
+            <div class="absolute inset-0 z-0 bg-[url('shedent.1.jpg')] bg-cover bg-center opacity-40"></div>
+            <div class="absolute inset-0 z-10 bg-gradient-to-b from-transparent to-slate-500/80"></div>
+
+            <div class="relative z-20 h-full flex flex-col justify-center">
+                <!-- Slides -->
+                <div class="flex transition-transform duration-500 ease-in-out" id="slides">
+                    <div class="min-w-full px-12 text-center text-white">
+                        <h3 class="text-5xl font-black mb-6 tracking-tight">Modern Dentistry In a calm environment</h3>
+                        <p class="text-xl text-slate-200 max-w-2xl mx-auto font-medium">Providing exceptional dental care in a comfortable and welcoming environment. Come and experience the difference! With our state-of-the-art facilities and compassionate staff, you'll feel right at home.</p>
+                    </div>
+                    <div class="min-w-full px-12 text-center text-white">
+                        <h2 class="text-5xl font-black mb-6 tracking-tight">Services</h2>
+                        <p class="text-xl text-slate-200 max-w-2xl mx-auto font-medium">We offer a wide range of dental services to meet all your oral health needs.</p>
+                    </div>
+                    <div class="min-w-full px-12 text-center text-white">
+                        <h2 class="text-5xl font-black mb-6 tracking-tight leading-tight">Protocol, Rules and Guidelines </h2>
+                        <p class="text-xl text-slate-200 max-w-2xl mx-auto font-medium mb-8">Our comprehensive set of protocols and guidelines ensure the highest standards of care and safety for all patients.</p>
+                        <a href="" class="inline-block bg-green-600 hover:bg-green-700 text-white px-8 py-3 rounded-full font-bold transition-all">Browse Guidelines</a>
+
+                    </div>
+                </div>
+
+                <!-- Navigation Buttons -->
+                <button id="prevBtn" class="absolute left-4 top-1/2 -translate-y-1/2 z-30 bg-white/10 hover:bg-white/30 text-white p-4 rounded-full backdrop-blur-md transition-all focus:outline-none">
+                    <i class="fa-solid fa-chevron-left text-2xl"></i>
+                </button>
+                <button id="nextBtn" class="absolute right-4 top-1/2 -translate-y-1/2 z-30 bg-white/10 hover:bg-white/30 text-white p-4 rounded-full backdrop-blur-md transition-all focus:outline-none">
+                    <i class="fa-solid fa-chevron-right text-2xl"></i>
+                </button>
+            </div>
+        </section>
+
+        
+    <!-- Services Offered -->
+    <section class="py-16 bg-white">
+        <div class="w-[1000px] mx-auto px-6">
+            <div class="flex gap-6 text-center">
+                <div class="w-[250px] bg-gradient-to-b from-gray-50 to-white p-4 rounded-xl shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1">
+                    <i class="fas fa-tooth text-4xl text-indigo-600 mb-4"></i>
+                    <h3 class="text-xl font-semibold text-gray-800">Teeth Whitening</h3>
+                </div>
+                <div class="w-[250px] bg-gradient-to-b from-gray-50 to-white p-4 rounded-xl shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1">
+                    <i class="fas fa-teeth-open text-4xl text-indigo-600 mb-4"></i>
+                    <h3 class="text-xl font-semibold text-gray-800">Teeth Cleaning</h3>
+                </div>
+                <div class="w-[250px] bg-gradient-to-b from-gray-50 to-white p-4 rounded-xl shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1">
+                    <i class="fas fa-ruler-combined text-4xl text-indigo-600 mb-4"></i>
+                    <h3 class="text-xl font-semibold text-gray-800">Quality Brackets</h3>
+                </div>
+                <div class="w-[250px] bg-gradient-to-b from-gray-50 to-white p-4 rounded-xl shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1">
+                    <i class="fas fa-tooth text-4xl text-indigo-600 mb-4"></i>
+                    <h3 class="text-xl font-semibold text-gray-800">Dental Implants</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+ <!-- Empty Placeholder Grids -->
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1: Emergency Care -->
+                <div class="p-8 rounded-3xl border-2 border-dashed border-blue-200 bg-slate-50 flex flex-col items-center text-center font-serif">
+                    <h3 class="text-3xl font-black mb-4 tracking-tight text-blue-900">Emergency Care</h3>
+                    <p class="text-lg text-gray-700 mb-6 font-medium">We provide prompt and effective emergency dental care to address urgent oral health issues and alleviate pain.</p>
+                    <a href="" class="inline-block bg-red-600 hover:bg-red-700 text-white px-8 py-3 rounded-full font-bold transition-all mb-6">Learn More</a>
+                    <ul class="text-left text-gray-600 list-disc pl-6 space-y-1">
+                            <li>24/7 Availability</li>
+                            <li>Experienced Professionals</li>
+                            <li>Modern Equipment</li>
+                        </ul>
+                </div>
+                <!-- Service Card 2: Orthodontics -->
+                <div class="p-8 rounded-3xl border-2 border-dashed border-blue-200 bg-slate-50 flex flex-col items-center text-center font-serif">
+                    <h3 class="text-3xl font-black mb-4 tracking-tight text-blue-900">Orthodontics</h3>
+                    <p class="text-lg text-gray-700 mb-6 font-medium">Transform your smile with our advanced orthodontic treatments and personalized care.</p>
+                    <a href="" class="inline-block bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-full font-bold transition-all">Learn More</a>
+                </div>
+                <!-- Service Card 3: General Dentistry -->
+                <div class="p-8 rounded-3xl border-2 border-dashed border-blue-200 bg-slate-50 flex flex-col items-center text-center font-serif">
+                    <h3 class="text-3xl font-black mb-4 tracking-tight text-blue-900">General Dentistry</h3>
+                    <p class="text-lg text-gray-700 mb-6 font-medium">Comprehensive dental care for maintaining optimal oral health and preventing future issues.</p>
+                    <a href="" class="inline-block bg-green-600 hover:bg-green-700 text-white px-8 py-3 rounded-full font-bold transition-all">Learn More</a>
+                </div>
+            </div>
+        </div>
+
+
+
+
+    </main>
+<section class="p-4">
+    <h2 class="text-3xl font-serif mb-8 text-center text-gray-800">Meet Our Specialists</h2>
+ <div class="grid gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 p-4"> 
+        <div class="w-full h-auto shadow-lg rounded-lg overflow-hidden transition-transform duration-300 hover:scale-105 cursor-pointer">
+            <img src="man.1.jpg" class="w-full h-96 object-cover">
+            <div class="p-4">
+                <h1 class="text-xl font-bold text-gray-900">Dr. Dan Barran</h1>
+                <p class="text-gray-600 mt-2">Professional Orthodontist specializing in straightening teeth using modern braces and aligners.</p>
+                <div class="mt-6">
+                    <a href="form.html" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-lg transition-colors">
+                        Book appointment
+                    </a>
+                </div>
+             </div>
+
+        </div>
+        <div class="w-full h-auto shadow-lg rounded-lg overflow-hidden transition-transform duration-300 hover:scale-105 cursor-pointer">
+            <img src="man2..jpg" class="w-full h-96 object-cover">
+            <div class="p-4">
+                <h1 class="text-xl font-bold text-gray-900">Dr. Sarah Johnson</h1>
+                <p class="text-gray-600 mt-2">Experienced Endodontist specializing in root canal therapy to save damaged teeth.</p>
+                <div class="mt-6">
+                    <a href="form.html" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-lg transition-colors">
+                        Book appointment
+                    </a>
+                </div>
+             </div>
+        </div>
+        <div class="w-full h-auto shadow-lg rounded-lg overflow-hidden transition-transform duration-300 hover:scale-105 cursor-pointer">
+            <img src="man.3.jpg" class="w-full h-96 object-cover">
+            <div class="p-4">
+                <h1 class="text-xl font-bold text-gray-900">Dr. Michael Smith</h1>
+                <p class="text-gray-600 mt-2">Specializing in cosmetic dentistry to enhance your smile and boost your confidence.</p>
+                <div class="mt-6">
+                    <a href="form.html" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-lg transition-colors">
+                        Book appointment
+                    </a>
+                </div>
+             </div>
+           
+        </div>
+          <div class="w-full h-auto shadow-lg rounded-lg overflow-hidden transition-transform duration-300 hover:scale-105 cursor-pointer">
+            <img src="man.4.jpg" class="w-full h-96 object-cover">
+            <div class="p-4">
+                <h1 class="text-xl font-bold text-gray-900">Dr. Otto Schmidt</h1>
+                <p class="text-gray-600 mt-2">Expert in pediatric dentistry, providing gentle care for children's dental health.</p>
+                <div class="mt-6">
+                    <a href="form.html" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-lg transition-colors">
+                        Book appointment
+                    </a>
+                </div>
+             </div>
+        </div>
+
+        <section class="p-4 items-center">
+    <h2 class="text-3xl font-serif mb-8 text-center text-gray-800">Our Location</h2>
+    
+    <div class="w-full h-96 rounded-lg overflow-hidden shadow-lg">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.835434509374!2d144.955651315316!3d-37.81732797975171!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad642af0f11fd81%3A0xf577d9a651e5e9b!2sEnvato%20Headquarters!5e0!3m2!1sen!2sau!4v1618317047368!5m2!1sen!2sau" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+
+        </section>
+</div>
+</section>
+
+
+    <!-- Blog Preview Section -->
+    <section class="py-20 bg-white">
+        <div class="w-[1000px] mx-auto px-6">
+            <h2 class="text-4xl font-extrabold text-center text-gray-800 mb-4 tracking-tight">Latest Blog Posts</h2>
+            <p class="text-gray-600 text-center mb-12 w-[700px] mx-auto">
+                Stay updated with our latest dental care tips and news.
+            </p>
+            <div class="flex gap-6">
+                <div class="w-[333px] bg-gray-50 p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                    <img src="91e258e3-70e7-403b-88fa-0adc25632853.jpg" alt="Blog 1" class="w-full h-48 object-cover rounded-lg mb-4">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Top 5 Tips for a Brighter Smile</h3>
+                    <p class="text-gray-600 mb-4">Learn how to maintain a healthy and bright smile with these simple tips.</p>
+                    <a href="#" class="text-indigo-600 hover:text-indigo-800 transition-all duration-300">Read More</a>
+                </div>
+                <div class="w-[333px] bg-gray-50 p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                    <img src="download.jpg" alt="Blog 2" class="w-full h-48 object-cover rounded-lg mb-4">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Benefits of Regular Checkups</h3>
+                    <p class="text-gray-600 mb-4">Discover why regular dentist visits are crucial for oral health.</p>
+                    <a href="#" class="text-indigo-600 hover:text-indigo-800 transition-all duration-300">Read More</a>
+                </div>
+                <div class="w-[333px] bg-gray-50 p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                    <img src="shedent.1.jpg" alt="Blog 3" class="w-full h-48 object-cover rounded-lg mb-4">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Understanding Dental Implants</h3>
+                    <p class="text-gray-600 mb-4">Everything you need to know about dental implants.</p>
+                    <a href="#" class="text-indigo-600 hover:text-indigo-800 transition-all duration-300">Read More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 bg-gradient-to-b from-gray-50 to-white">
+        <div class="w-[1000px] mx-auto px-6">
+            <h2 class="text-4xl font-extrabold text-center text-gray-800 mb-4 tracking-tight">Frequently Asked Questions</h2>
+            <p class="text-gray-600 text-center mb-12 w-[700px] mx-auto">
+                Find answers to common questions about our dental services.
+            </p>
+            <div class="space-y-4">
+                <details class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 border-l-4 border-indigo-600">
+                    <summary class="text-lg font-semibold text-gray-800 cursor-pointer">How often should I visit the dentist?</summary>
+                    <p class="text-gray-600 mt-2">We recommend a visit every six months for checkups and cleanings to maintain optimal oral health.</p>
+                </details>
+                <details class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 border-l-4 border-indigo-600">
+                    <summary class="text-lg font-semibold text-gray-800 cursor-pointer">Does teeth whitening hurt?</summary>
+                    <p class="text-gray-600 mt-2">Our whitening procedures are safe and painless, with minimal sensitivity that subsides quickly.</p>
+                </details>
+                <details class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 border-l-4 border-indigo-600">
+                    <summary class="text-lg font-semibold text-gray-800 cursor-pointer">What should I do in a dental emergency?</summary>
+                    <p class="text-gray-600 mt-2">Contact us at + (123) 456 7890 for immediate emergency dental services.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-20 bg-gradient-to-br from-gray-100 to-gray-200 relative">
+        <div class="w-[1000px] mx-auto px-6">
+            <!-- Wave Divider -->
+            <div class="absolute top-0 left-0 w-full h-[48px] overflow-hidden">
+                <svg class="relative block w-full h-12" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                    <path d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113.64,31.08,1200,56.86V0Z" fill="#ffffff"></path>
+                </svg>
+            </div>
+            <h2 class="text-4xl font-extrabold text-center text-gray-800 mb-4 pt-12 tracking-tight">Get in Touch</h2>
+            <p class="text-gray-600 text-center mb-12 w-[700px] mx-auto">
+                A small river named Duden flows by, creating a serene setting for your inquiries.
+            </p>
+            <div class="flex gap-8">
+                <!-- Contact Form -->
+                <div class="w-[500px]">
+                    <div class="bg-white p-8 rounded-2xl shadow-xl border-t-4 border-indigo-600 hover:shadow-2xl transition-all duration-300">
+                        <form>
+                            <select class="w-full p-3 mb-4 rounded-lg bg-gray-50 border border-gray-300 text-gray-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition">
+                                <option value="">Select Inquiry Type</option>
+                                <option value="appointment">Appointment</option>
+                                <option value="billing">Billing</option>
+                                <option value="general">General Inquiry</option>
+                            </select>
+                            <input type="text" placeholder="Name" class="w-full p-3 mb-4 rounded-lg bg-gray-50 border border-gray-300 text-gray-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition">
+                            <input type="email" placeholder="Email" class="w-full p-3 mb-4 rounded-lg bg-gray-50 border border-gray-300 text-gray-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition">
+                            <textarea placeholder="Message" class="w-full p-3 mb-4 rounded-lg bg-gray-50 border border-gray-300 text-gray-800 h-32 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition"></textarea>
+                            <button type="submit" class="w-full bg-gradient-to-r from-indigo-600 to-blue-600 text-white p-3 rounded-lg hover:from-indigo-700 hover:to-blue-700 transition-all duration-300 shadow-md">
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+                <!-- Contact Info -->
+                <div class="w-[500px]">
+                    <div class="bg-blue-900 text-white p-8 rounded-2xl shadow-xl border-t-4 border-indigo-600 hover:shadow-2xl transition-all duration-300">
+                        <h3 class="text-xl font-semibold mb-4">Contact Information</h3>
+                        <p class="mb-4 flex items-center">
+                            <i class="fas fa-map-marker-alt mr-2 text-indigo-300"></i>
+                            123 Duden Road, Dental City, DC 12345
+                        </p>
+                        <p class="mb-4 flex items-center">
+                            <i class="fas fa-phone-alt mr-2 text-indigo-300"></i>
+                            <a href="tel:+1234567890" class="hover:text-indigo-300 transition">+ (123) 456 7890</a>
+                        </p>
+                        <p class="mb-4 flex items-center">
+                            <i class="fas fa-envelope mr-2 text-indigo-300"></i>
+                            <a href="mailto:info@dentacare.com" class="hover:text-indigo-300 transition">info@dentacare.com</a>
+                        </p>
+                        <p class="mb-6 flex items-center">
+                            <i class="fas fa-clock mr-2 text-indigo-300"></i>
+                            Mon-Fri 9 AM - 5 PM
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="bg-blue-900 text-white relative">
+        <!-- Wave Divider -->
+        <div class="absolute top-0 left-0 w-full h-[48px] overflow-hidden">
+            <svg class="relative block w-full h-12" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113.64,31.08,1200,56.86V0Z" fill="#f3f4f6"></path>
+            </svg>
+        </div>
+        <div class="w-[1000px] mx-auto px-6 py-12">
+            <div class="flex gap-6">
+                <div class="w-[250px]">
+                    <h3 class="text-lg font-semibold mb-4 text-indigo-300">DentaCare</h3>
+                    <p class="text-gray-300 text-sm">A small river named Duden flows by, offering a serene dental experience.</p>
+                </div>
+                <div class="w-[250px]">
+                    <h3 class="text-lg font-semibold mb-4 text-indigo-300">Quick Links</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="text-gray-300 hover:text-indigo-400 transition-all duration-300">Home</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-indigo-400 transition-all duration-300">About</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-indigo-400 transition-all duration-300">Services</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-indigo-400 transition-all duration-300">Doctors</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-indigo-400 transition-all duration-300">Blog</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-indigo-400 transition-all duration-300">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="w-[250px]">
+                    <h3 class="text-lg font-semibold mb-4 text-indigo-300">Services</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="text-gray-300 hover:text-indigo-400 transition-all duration-300">Teeth Whitening</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-indigo-400 transition-all duration-300">Teeth Cleaning</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-indigo-400 transition-all duration-300">Quality Brackets</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-indigo-400 transition-all duration-300">Dental Implants</a></li>
+                    </ul>
+                </div>
+                <div class="w-[250px]">
+                    <h3 class="text-lg font-semibold mb-4 text-indigo-300">Contact Us</h3>
+                    <p class="text-gray-300 text-sm flex items-center">
+                        <i class="fas fa-map-marker-alt mr-2 text-indigo-300"></i>
+                        123 Duden Road, Dental City, DC 12345
+                    </p>
+                    <p class="text-gray-300 text-sm flex items-center">
+                        <i class="fas fa-phone-alt mr-2 text-indigo-300"></i>
+                        <a href="tel:+1234567890" class="hover:text-indigo-400 transition">+ (123) 456 7890</a>
+                    </p>
+                    <p class="text-gray-300 text-sm flex items-center">
+                        <i class="fas fa-envelope mr-2 text-indigo-300"></i>
+                        <a href="mailto:info@dentacare.com" class="hover:text-indigo-400 transition">info@dentacare.com</a>
+                    </p>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="#" class="text-gray-300 hover:text-indigo-400 transition-all duration-300"><i class="fab fa-facebook-f fa-lg"></i></a>
+                        <a href="#" class="text-gray-300 hover:text-indigo-400 transition-all duration-300"><i class="fab fa-twitter fa-lg"></i></a>
+                        <a href="#" class="text-gray-300 hover:text-indigo-400 transition-all duration-300"><i class="fab fa-instagram fa-lg"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-8 text-gray-300 text-sm">
+                <p>© 2025 DentaCare. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script>
+        const slidesContainer = document.getElementById('slides');
+        const slideCount = slidesContainer.children.length;
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        let currentIndex = 0;
+        let slideInterval;
+
+        function updateSlider() {
+            slidesContainer.style.transform = `translateX(-${currentIndex * 100}%)`;
+        }
+
+        function nextSlide() {
+            currentIndex = (currentIndex + 1) % slideCount;
+            updateSlider();
+        }
+
+        function prevSlide() {
+            currentIndex = (currentIndex - 1 + slideCount) % slideCount;
+            updateSlider();
+        }
+
+        function startAutoSlide() {
+            clearInterval(slideInterval);
+            slideInterval = setInterval(nextSlide, 5000);
+        }
+
+        nextBtn.addEventListener('click', () => {
+            nextSlide();
+            startAutoSlide();
+        });
+
+        prevBtn.addEventListener('click', () => {
+            prevSlide();
+            startAutoSlide();
+        });
+
+        startAutoSlide();
+    </script>
+</body>
+</html>
